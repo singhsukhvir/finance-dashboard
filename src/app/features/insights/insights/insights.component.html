@@ -1,0 +1,25 @@
+<h2>Insights</h2>
+
+<div class="insights">
+
+  <mat-card>
+    <h3>Highest Spending Category</h3>
+    <p>
+      {{ txService.highestSpendingCategory().category }}
+      (₹{{ txService.highestSpendingCategory().amount }})
+    </p>
+  </mat-card>
+
+  <mat-card>
+    <h3>Monthly Comparison</h3>
+    <p>Current: ₹{{ txService.monthlyComparison().current }}</p>
+    <p>Last: ₹{{ txService.monthlyComparison().last }}</p>
+    <p>Difference: ₹{{ txService.monthlyComparison().diff }}</p>
+  </mat-card>
+
+  <mat-card>
+    <h3>Insight</h3>
+    <p>{{ txService.insightMessage() }}</p>
+  </mat-card>
+
+</div>

@@ -1,0 +1,59 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+
+.dark {
+  background-color: #121212;
+  color: white;
+}
+
+.dark mat-card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.dark table {
+  background-color: #1e1e1e;
+}
+
+.dark .mat-mdc-form-field {
+  color: white;
+}
+
+/* 🌙 DARK MODE ROOT */
+.dark {
+  background-color: #121212;
+  color: white;
+}
+
+/* 📊 TABLE BACKGROUND */
+.dark .mat-mdc-table {
+  background-color: #1e1e1e;
+}
+
+/* 🧾 HEADER */
+.dark .mat-mdc-header-row {
+  background-color: #2a2a2a;
+}
+
+.dark .mat-mdc-header-cell {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* 📄 ROWS */
+.dark .mat-mdc-row {
+  background-color: #1e1e1e;
+}
+
+/* 🔤 CELL TEXT */
+.dark .mat-mdc-cell {
+  color: #e0e0e0;
+}
+
+/* 🖱️ HOVER EFFECT (nice UX) */
+.dark .mat-mdc-row:hover {
+  background-color: #333333;
+}

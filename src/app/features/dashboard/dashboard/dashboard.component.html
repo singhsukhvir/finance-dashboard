@@ -1,0 +1,32 @@
+<div class="cards">
+
+  <mat-card>
+    <h3>Total Balance</h3>
+    <p>{{ txService.balance() }}</p>
+  </mat-card>
+
+  <mat-card>
+    <h3>Total Income</h3>
+    <p>{{ txService.totalIncome() }}</p>
+  </mat-card>
+
+  <mat-card>
+    <h3>Total Expense</h3>
+    <p>{{ txService.totalExpense() }}</p>
+  </mat-card>
+
+</div>
+
+<div class="charts">
+
+  <div class="chart-box">
+    <canvas #lineChart></canvas>
+  </div>
+
+  <div class="chart-box">
+    <canvas #pieChart></canvas>
+  </div>
+
+</div>
+
+
